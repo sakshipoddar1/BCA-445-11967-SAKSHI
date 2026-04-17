@@ -1,0 +1,21 @@
+# Node Modules
+**/node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# Build output
+frontend/.next/
+frontend/out/
+backend/dist/
+backend/build/
+
+# OS + Editor files
+.DS_Store
+.vscode/
+
+
+dist/
